@@ -1,8 +1,10 @@
 # HGPRGDel
 
+**[Download Python (.whl)](https://github.com/yangziwei96/HGPRGDel/releases/download/v1.2.0/hgprgdel-1.2.0-py3-none-any.whl)** · [v1.2.0 release notes](https://github.com/yangziwei96/HGPRGDel/releases/tag/v1.2.0)
+
 HGPRGDel ranks genes by deletion priority for growth-coupled production of a target metabolite. It combines protein sequences and metabolite structures with gene–protein–reaction (GPR) rules and the reaction network of a genome-scale metabolic model.
 
-**Python 1.2.0** · [Installation](#python) · [Quick start](#quick-start) · [Your own data](#use-your-own-data) · [Outputs](#read-the-results) · [Python API](#python-api)
+[Installation](#python) · [Quick start](#quick-start) · [Your own data](#use-your-own-data) · [Outputs](#read-the-results) · [Python API](#python-api)
 
 ## How HGPRGDel works
 
@@ -18,11 +20,13 @@ The ranking orders candidates for downstream metabolic analysis. Growth coupling
 
 ### Python
 
-Use Python 3.11 or later. Version 1.2 includes updated checkpoints for all three networks. For custom checkpoints trained with 1.1.2, use that version or retrain with 1.2. In a virtual environment, install the wheel from its download directory or install the source tree with `python -m pip install .`.
+Use Python 3.11 or later. [Download the wheel](https://github.com/yangziwei96/HGPRGDel/releases/download/v1.2.0/hgprgdel-1.2.0-py3-none-any.whl), activate a virtual environment and run the following command from the download directory.
 
 ```bash
 python -m pip install ./hgprgdel-1.2.0-py3-none-any.whl
 ```
+
+To install from the source directory, run `python -m pip install .`. For custom checkpoints trained with 1.1.2, use that version or retrain with 1.2.
 
 ## Quick start
 
